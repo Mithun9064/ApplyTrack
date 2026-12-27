@@ -590,8 +590,6 @@ These are proposed enhancements and are not currently implemented features.
 
 The following sections are reserved for screenshots of the actual application.
 
-## 16. Screenshots
-
 ### 16.1 Application Dashboard – Desktop
 
 ![Desktop Dashboard](./docs/screenshot-desktop.png)
